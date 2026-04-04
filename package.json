@@ -5,7 +5,9 @@
   "main": "cli.js",
   "scripts": {
     "start": "node cli.js",
-    "help": "node cli.js --help"
+    "help": "node cli.js --help",
+    "python-start": "python kazConvert.py",
+    "python-help": "python kazConvert.py --help"
   },
   "keywords": [
     "kazakh",
@@ -13,7 +15,9 @@
     "converter",
     "cyrillic",
     "arabic",
-    "translation"
+    "translation",
+    "python",
+    "nodejs"
   ],
   "author": "阿依丁·艾哈提",
   "license": "MIT",
@@ -23,9 +27,11 @@
   },
   "homepage": "https://github.com/ayden-omega/kazakh-convert",
   "bin": {
-    "kazakh-convert": "./cli.js"
+    "kazakh-convert": "./cli.js",
+    "kazakh-convert-python": "./kazConvert.py"
   },
   "engines": {
-    "node": ">=12.0.0"
+    "node": ">=12.0.0",
+    "python": ">=3.6.0"
   }
 }
